@@ -1,0 +1,8 @@
+{
+  "scope": "OOXML DOCX 文档段落解析器，统计 `<w:p>` 段落与 `<w:tbl>` 表格块并显式报告未知不支持节点而非静默丢弃。",
+  "domain": "含段落、表格与不支持宏节点的 OOXML 片段共 24 组文档解析验证。",
+  "mutant": [
+    "    if unsupported > 0 {",
+    "    if false {"
+  ]
+}
