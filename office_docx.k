@@ -1,7 +1,7 @@
 namespace office_docx;
 
 import std;
-import .internal.core;
+import .internal.office_docx_core;
 
 struct DocxSummary {
     ok:         bool = false,
@@ -25,9 +25,9 @@ fn read_document(xml: const u8[:]) -> DocxSummary {
     var tbls:        i64 = 0;
     var unsupported: i64 = 0;
     for i in 0..xml.len {
-        if core::has_tag_at(xml, i, "<w:p>") { paras += 1; }
-        if core::has_tag_at(xml, i, "<w:tbl") { tbls += 1; }
-        if core::has_tag_at(xml, i, "<w:ole") { unsupported += 1; }
+        if office_docx_core::has_tag_at(xml, i, "<w:p>") { paras += 1; }
+        if office_docx_core::has_tag_at(xml, i, "<w:tbl") { tbls += 1; }
+        if office_docx_core::has_tag_at(xml, i, "<w:ole") { unsupported += 1; }
     }
     if unsupported > 0 {
         return DocxSummary { ok: false, rc: 2, paragraphs: paras, tables: tbls };

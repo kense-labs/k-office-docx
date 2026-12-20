@@ -1,4 +1,4 @@
-namespace core;
+namespace office_docx_core;
 
 fn has_tag_at(s: const u8[:], pos: i64, tag: const u8[:]) -> bool {
     if pos + tag.len > s.len { return false; }
