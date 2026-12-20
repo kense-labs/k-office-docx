@@ -1,6 +1,6 @@
 # k-office-docx
 
-K1382 · 文本文档交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1382 · 文本文档交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 OOXML DOCX 文档段落解析器，统计 `<w:p>` 段落与 `<w:tbl>` 表格块并显式报告未知不支持节点而非静默丢弃。
 
@@ -11,7 +11,7 @@ OOXML DOCX 文档段落解析器，统计 `<w:p>` 段落与 `<w:tbl>` 表格块�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_docx;`：
 
 ```sh
-k add kense-labs/k-office-docx --version "^0.1.0"
+k add kense-labs/k-office-docx --version "^0.1.1"
 k lock
 k audit
 ```
